@@ -1,5 +1,5 @@
 <a href="https://www.artech-digital.com/">
-  <img src="./assets/banner.svg" alt="Artur Abdullin — ex-Google and NGINX engineer, founder of Artech Digital" width="100%">
+  <img src="./assets/banner.svg" alt="Artur Abdullin - ex-Google and NGINX engineer, founder of Artech Digital" width="100%">
 </a>
 
 # Artur Abdullin
@@ -15,9 +15,9 @@ I founded [Artech Digital](https://www.artech-digital.com/) in 2023, where I lea
 
 ## What I build
 
-- **[AI MVPs](https://www.artech-digital.com/ai-mvp-development)** — Production AI web and mobile apps, from architecture and clickable prototype to deployment, with weekly live demos.
-- **[AI agents and automation](https://www.artech-digital.com/services)** — LLM workflows, chat and RAG, multi-agent automation with tool use, and voice, video, and computer vision systems.
-- **[Production rescues](https://www.artech-digital.com/ai-app-rescue)** — Turning prototypes from Cursor, Lovable, Base44, or Claude Code into production apps: architecture, authentication, payments, security hardening, databases, and deployment.
+- **[AI MVPs](https://www.artech-digital.com/ai-mvp-development)** - Production AI web and mobile apps, from architecture and clickable prototype to deployment, with weekly live demos.
+- **[AI agents and automation](https://www.artech-digital.com/services)** - LLM workflows, chat and RAG, multi-agent automation with tool use, and voice, video, and computer vision systems.
+- **[Production rescues](https://www.artech-digital.com/ai-app-rescue)** - Turning prototypes from Cursor, Lovable, Base44, or Claude Code into production apps: architecture, authentication, payments, security hardening, databases, and deployment.
 
 ## Selected work
 
@@ -34,18 +34,18 @@ I founded [Artech Digital](https://www.artech-digital.com/) in 2023, where I lea
 
 > "Before we were using the tool, it would probably take us 30 to 40 minutes to put the presentation together. Now it probably takes two minutes."
 >
-> — **David Gurnett**, UK Credit Insurance Brokers
+> - **David Gurnett**, UK Credit Insurance Brokers
 
 ## Experience
 
-**Founder & Managing Director — Artech Digital** · 2023–present
+**Founder & Managing Director - Artech Digital** · 2023–present
 - Lead an in-house team of eight, with no subcontractors, delivering AI products across healthcare, insurance, legal, real estate, construction, and SaaS.
 
-**Software Engineer — NGINX** · started 2019
+**Software Engineer - NGINX** · started 2019
 - Built reusable React and TypeScript components for NGINX Management Suite's API-Manager and DevPortal modules, increasing development efficiency by **30%**, and wrote customer-facing APIs in Node.js and Express.
 - Developed a Playwright end-to-end automation framework that increased regression coverage by **40%** and cut test execution time by **up to 70%**.
 
-**Test Automation Engineer — Google** · 2017–2018
+**Test Automation Engineer - Google** · 2017–2018
 - Worked on a global messaging platform with **100 million downloads**; wrote device-provisioning scripts that reduced configuration time by **80%**, and a Selenium framework that reduced testing time for internal web tools by **80%**.
 
 Earlier: software engineer in test at Craftable and QA engineer at Reachify.
